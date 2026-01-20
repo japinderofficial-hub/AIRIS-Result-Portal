@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Results - AIRIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">
+            <img src="airis-logo.png" alt="AIRIS Logo" class="nav-logo">
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="results.html" class="active">Check Results</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="glass-card">
+            <h2 style="margin-bottom: 2rem; font-size: 2rem;">Check Entrance Exam Result</h2>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Enter your Enrollment Number">
+                <button id="search-btn" class="cta-button" style="border: none; cursor: pointer;">Search</button>
+            </div>
+
+            <div id="result-container">
+                <!-- Results will be injected here via JavaScript -->
+                <p style="color: var(--text-secondary);">Enter your Roll Number to view your result details.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 AIRIS. All rights reserved. <br> Artificial Intelligence and Research Innovation Society.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
